@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\app_start\\identityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:app_start\\identityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|d:\\jouch\\web development\\practice\\practice 10\\onlinestore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\rolesadmin\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\rolesadmin\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\rolesadmin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\rolesadmin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\rolesadmin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\rolesadmin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\rolesadmin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\rolesadmin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\views\\rolesadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:views\\rolesadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\controllers\\rolesadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:controllers\\rolesadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\viewmodels\\roleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:viewmodels\\roleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDCB3DF-FFAB-4CC5-A2FC-01B9185086CD}|OnlineStore.csproj|solutionrelative:app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:11:33.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:02:41.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-10T07:50:00.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdentityConfig.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\App_Start\\IdentityConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\IdentityConfig.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\App_Start\\IdentityConfig.cs*",
+              "RelativeToolTip": "App_Start\\IdentityConfig.cs*",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAqwH4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:51:14.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:03:05.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:03:26.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Content\\Site.css",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Content\\Site.css",
+              "RelativeToolTip": "Content\\Site.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvyIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-10T08:05:53.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\RolesAdmin\\Delete.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Delete.cshtml",
+              "RelativeToolTip": "Views\\RolesAdmin\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:01:43.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\RolesAdmin\\Edit.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Edit.cshtml",
+              "RelativeToolTip": "Views\\RolesAdmin\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:01:21.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\RolesAdmin\\Create.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Create.cshtml",
+              "RelativeToolTip": "Views\\RolesAdmin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:00:20.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\RolesAdmin\\Details.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Details.cshtml",
+              "RelativeToolTip": "Views\\RolesAdmin\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T07:59:30.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\RolesAdmin\\Index.cshtml",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Views\\RolesAdmin\\Index.cshtml",
+              "RelativeToolTip": "Views\\RolesAdmin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T07:59:00.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RolesAdminController.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Controllers\\RolesAdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RolesAdminController.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Controllers\\RolesAdminController.cs",
+              "RelativeToolTip": "Controllers\\RolesAdminController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwMMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:58:15.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoleViewModel.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\ViewModels\\RoleViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RoleViewModel.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\ViewModels\\RoleViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:57:40.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Startup.Auth.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\App_Start\\Startup.Auth.cs",
+              "RelativeDocumentMoniker": "App_Start\\Startup.Auth.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\App_Start\\Startup.Auth.cs",
+              "RelativeToolTip": "App_Start\\Startup.Auth.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:54:10.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "Models\\IdentityModels.cs",
+              "ToolTip": "D:\\Jouch\\Web Development\\Practice\\practice 10\\OnlineStore\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "Models\\IdentityModels.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:50:28.736Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
